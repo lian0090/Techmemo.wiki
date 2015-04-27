@@ -5,9 +5,9 @@
 
           tar -zxvf R-3.2.0.tar.gz
           cd R-3.2.0
-           ./configure --prefix=/mnt/research/quantgen/RLib/ --enable-R-shlib
+          ./configure --prefix=/mnt/research/quantgen/RLib/ --enable-R-shlib
           make
-           make install
+          make install
 * Add /mnt/research/quantgen/RLib/ to your PATH environment variable. 
 
         vi .bash_profile 
