@@ -17,3 +17,15 @@
      p=length(ids$snp.id)
      N=length(ids$sample.id)
 ```
+* Get genotypes
+```R
+#get SNPs for all individuals and 100 SNP ids.
+#SNP in columns (snpfirstdim=F)
+geno=snpgdsGetGeno(genofile,sample.id=NULL,snp.id=ids$snp.id[1:100],snpfirstdim=F)
+dim(geno)
+[1] 2994  100
+#get the first 30 SNPs for all individuals
+geno <- read.gdsn(index.gdsn(genofile, "genotype"), start=c(1,1), count=c(-1,30))
+dim(geno)
+[1] 2994   30
+```
