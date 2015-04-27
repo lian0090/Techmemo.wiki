@@ -27,6 +27,13 @@ http://stackoverflow.com/questions/13146852/r-2-15-install-in-redhat
     * Install GCC when need MPC, MPFR, GMP
     http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html
     
+*Use specific version of GCC
+Make uses some standard variables in order to determine which tools to use. the C-compiler variable is called "CC". You can set the CC variable, either directly in your Makefile
+       ` CC=/opt/gcc-4.0.1/bin/gcc`
+Or you can pass it on the command line like so:
+`make CC=/opt/gcc-4.0.1/bin/gcc`
+the third option is set /opt/gcc-4.0.1/bin into your search path.
+`export PATH=/opt/gcc-4.0.1/bin:$PATH`
     
 * create a directory in which you want to install R, e.g. /mnt/research/quantgen/RLib. 
 * Download R source code from CRAN: R-3.2.0.tar.gz
