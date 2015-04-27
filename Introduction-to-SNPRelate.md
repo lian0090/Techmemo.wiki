@@ -1,3 +1,6 @@
+SNPRelate Tutorial
+http://corearray.sourceforge.net/tutorials/SNPRelate/
+
 * read in data from plink bed file
 ```R
     bed <- "dupe_removed.bed"
