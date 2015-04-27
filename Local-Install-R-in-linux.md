@@ -24,6 +24,8 @@ References
 https://gcc.gnu.org/install/configure.html
 + GFortran page
 https://gcc.gnu.org/wiki/GFortranSource
++ Install GCC when need MPC, MPFR, GMP
+http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html
     
     
 * create a directory in which you want to install R, e.g. /mnt/research/quantgen/RLib. 
