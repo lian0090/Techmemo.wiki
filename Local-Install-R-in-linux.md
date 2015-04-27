@@ -1,6 +1,29 @@
 # Local Install R 
 http://stackoverflow.com/questions/13146852/r-2-15-install-in-redhat
+* Install GFortran
++ download gcc-5.1.0.tar.gz 
++ tar -xvzf gcc-5.1.0.tar.gz
++ mkdir gcc-build
++ mkdir gcc-trunk
++ cd gcc-build
++ download MPC, MPFR, GMP, move them into the GCC source code
 
+     tar -xf ../mpfr-3.1.2.tar.xz
+     mv -v mpfr-3.1.2 mpfr
+     tar -xf ../gmp-6.0.0a.tar.xz
+     mv -v gmp-6.0.0 gmp
+     tar -xf ../mpc-1.0.3.tar.gz
+     mv -v mpc-1.0.3 mpc
+
++ ../gcc-5.1.0/configure  --prefix=$HOME/gcc-trunk --enable-languages=c,fortran 
++ make
++ make install
+Install GCC
+https://gcc.gnu.org/install/configure.html
+GFortran page
+https://gcc.gnu.org/wiki/GFortranSource
+    
+    
 * create a directory in which you want to install R, e.g. /mnt/research/quantgen/RLib. 
 * Download R source code from CRAN: R-3.2.0.tar.gz
 
