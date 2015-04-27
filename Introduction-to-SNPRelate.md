@@ -1,12 +1,12 @@
 * read in data from plink bed file
-    '''R
+```R
     bed <- "dupe_removed.bed"
     fam <- "dupe_removed.fam"
     bim <- "dupe_removed.bim"
 
     snpgdsBED2GDS(bed, fam, bim, "SNP_ALL.gds")
     genofile <- snpgdsOpen("SNP_ALL.gds")
-    '''
+```
 * Get Attributes 
       
      genofile <- snpgdsOpen("SNP_ALL.gds")
