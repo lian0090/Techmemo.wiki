@@ -10,15 +10,15 @@ http://stackoverflow.com/questions/13146852/r-2-15-install-in-redhat
 
 + download MPC, MPFR, GMP, move them into the GCC source code
 
-       tar -xf ../mpfr-3.1.2.tar.xz
-       mv -v mpfr-3.1.2 mpfr
-       tar -xf ../gmp-6.0.0a.tar.xz
-       mv -v gmp-6.0.0 gmp
-       tar -xf ../mpc-1.0.3.tar.gz
-       mv -v mpc-1.0.3 mpc
-       ../gcc-5.1.0/configure  --prefix=$HOME/gcc-trunk --enable-languages=c,fortran 
-       make
-       make install
+          tar -xf ../mpfr-3.1.2.tar.xz
+          mv -v mpfr-3.1.2 mpfr
+          tar -xf ../gmp-6.0.0a.tar.xz
+          mv -v gmp-6.0.0 gmp
+          tar -xf ../mpc-1.0.3.tar.gz
+          mv -v mpc-1.0.3 mpc
+          ../gcc-5.1.0/configure  --prefix=$HOME/gcc-trunk --enable-languages=c,fortran 
+          make
+          make install
 References
 + Install GCC
 https://gcc.gnu.org/install/configure.html
