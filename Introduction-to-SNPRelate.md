@@ -16,6 +16,8 @@
      #p is the Number of biallelic unique SNPs (SNPs on sex chromosomes are not included) 
      p=length(ids$snp.id)
      N=length(ids$sample.id)
+# Get all the SNP ID
+snp.id=read.gdsn(index.gdsn(genofile, "snp.id"))
 ```
 * Get genotypes
 ```R
