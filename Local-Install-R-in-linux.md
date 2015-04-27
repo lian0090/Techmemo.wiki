@@ -22,7 +22,7 @@ http://stackoverflow.com/questions/13146852/r-2-15-install-in-redhat
  .libPaths() will show the default installation directory
   The package will be installed to the RLib you set up in .Renviron file. 
 
-   vi ~/.Renviron
-   R_LIBS=~/Rlibs
+     vi ~/.Renviron
+     R_LIBS=~/Rlibs
 
   
