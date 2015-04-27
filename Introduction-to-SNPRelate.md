@@ -10,6 +10,7 @@
 * Get Attributes 
 ```R      
      genofile <- snpgdsOpen("SNP_ALL.gds")
+# Get the attributes of chromosome coding
      get.attr.gdsn(index.gdsn(genofile, "snp.chromosome")) 
      ids=snpgdsSummary("SNP_ALL.gds")
      #p is the Number of biallelic unique SNPs (SNPs on sex chromosomes are not included) 
