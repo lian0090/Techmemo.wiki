@@ -42,6 +42,11 @@ the third option is set /opt/gcc-4.0.1/bin into your search path.
         tar -zxvf R-3.2.0.tar.gz
         cd R-3.2.0
         ./configure --prefix=/mnt/research/quantgen/RLib/ --enable-R-shlib
+        CC="gcc " \
+        CXX="g++ " \
+        OBJC="gcc " \
+        F77="gfortran " \
+        FC="gfortran " \
         make
         make install
 
